@@ -1,6 +1,6 @@
 # Custom Triton Fused INT4/FP8 KV-Cache Attention Kernels
 
-[![Kaggle Run](https://img.shields.io/badge/Kaggle-Run%20T4%20Notebook-20BEFF?logo=kaggle&logoColor=white)](YOUR_KAGGLE_NOTEBOOK_URL)
+[![Kaggle Run](https://img.shields.io/badge/Kaggle-Run%20T4%20Notebook-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/code/akhilvarsh/triton-fused-kv-attention)
 ![GPU](https://img.shields.io/badge/GPU-L40S%20(sm__89)%20%7C%20T4%20(sm__75)-76B900?logo=nvidia&logoColor=white)
 ![OpenAI Triton](https://img.shields.io/badge/OpenAI%20Triton-3.6%20%2F%203.8-blue)
 
